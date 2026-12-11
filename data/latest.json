@@ -1,134 +1,71 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T08:07:21.921502",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:36:28.205238",
   "total_fetched": 100,
   "total_matched": 20,
   "papers": [
     {
-      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-      "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
-      "url": "https://arxiv.org/abs/2612.15482v1",
-      "pdf": "https://arxiv.org/pdf/2612.15482v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "pdf": "https://arxiv.org/pdf/2612.17347v1",
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
       ],
       "authors": [
-        "Thao Nguyen",
-        "Viet Nguyen",
-        "Krishna Kumar Singh",
-        "Eli Shechtman",
-        "Alexei A. Efros"
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel"
       ],
       "all_authors": [
-        "Thao Nguyen",
-        "Viet Nguyen",
-        "Krishna Kumar Singh",
-        "Eli Shechtman",
-        "Alexei A. Efros",
-        "Yong Jae Lee",
-        "Yuheng Li"
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel",
+        "Lunbo Xu",
+        "Xiaohui Tao",
+        "Zhe Gan"
       ],
       "affiliations": [
         {
-          "name": "Thao Nguyen",
+          "name": "Kartik Narayan",
           "affiliations": []
         },
         {
-          "name": "Viet Nguyen",
+          "name": "Tian Cao",
           "affiliations": []
         },
         {
-          "name": "Krishna Kumar Singh",
+          "name": "Zhen Yang",
           "affiliations": []
         },
         {
-          "name": "Eli Shechtman",
+          "name": "Peng Zhou",
           "affiliations": []
         },
         {
-          "name": "Alexei A. Efros",
+          "name": "Vishal M. Patel",
           "affiliations": []
         },
         {
-          "name": "Yong Jae Lee",
+          "name": "Lunbo Xu",
           "affiliations": []
         },
         {
-          "name": "Yuheng Li",
+          "name": "Xiaohui Tao",
+          "affiliations": []
+        },
+        {
+          "name": "Zhe Gan",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型",
-        "Agent"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": [
-        "Google",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
-      "url": "https://arxiv.org/abs/2612.15479v1",
-      "pdf": "https://arxiv.org/pdf/2612.15479v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Pang-Chi Lo",
-        "Kashu Yamazaki",
-        "Yash Jangir",
-        "Brian Yang",
-        "Yidi Zhang"
-      ],
-      "all_authors": [
-        "Pang-Chi Lo",
-        "Kashu Yamazaki",
-        "Yash Jangir",
-        "Brian Yang",
-        "Yidi Zhang",
-        "Katerina Fragkiadaki"
-      ],
-      "affiliations": [
-        {
-          "name": "Pang-Chi Lo",
-          "affiliations": []
-        },
-        {
-          "name": "Kashu Yamazaki",
-          "affiliations": []
-        },
-        {
-          "name": "Yash Jangir",
-          "affiliations": []
-        },
-        {
-          "name": "Brian Yang",
-          "affiliations": []
-        },
-        {
-          "name": "Yidi Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Katerina Fragkiadaki",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
         "多模态",
         "大模型",
@@ -147,146 +84,75 @@
       "identified_orgs": []
     },
     {
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
-      "url": "https://arxiv.org/abs/2612.15470v1",
-      "pdf": "https://arxiv.org/pdf/2612.15470v1",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "abstract": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for learning task-driven 3D evidence grounding and spatial question answering by reasoning on the same geometric evidence. Our approach decomposes spatial question answering into two stages. First, the vision-language model (VLM) predicts task-driven object instances as frame-wise oriented 3D bounding boxes. Using estimated camera poses, these predictions are aligned and fused into a shared reference coordinate frame. Second, the VLM answers the question based on both the video and the predicted 3D evidence. We supervise evidence grounding and evidence-conditioned spatial reasoning with stage-specific objectives. For evidence grounding, we combine structured-output supervision with a multi-view reprojection objective that enforces geometric consistency across views. For question answering, we distill geometric computation rules into the answering VLM through chain-of-thought (CoT) supervision, and generate response from the video, question, and boxes. Compared with a direct-answer-only baseline, our model improves performance by 13.1 points on ReVSI. By directly supervising the 3D evidence underlying spatial answers, Thinking with Spatial Evidence teaches models not only to predict the correct answer, but also to identify and reason from the spatial evidence. Our code, checkpoints will be publicly available. Project page: https://insait-institute.github.io/EvidenceThinker/",
+      "url": "https://arxiv.org/abs/2612.17323v1",
+      "pdf": "https://arxiv.org/pdf/2612.17323v1",
       "categories": [
-        "cs.RO",
-        "cs.LG"
+        "cs.CV"
       ],
       "authors": [
-        "Xvyuan Liu",
-        "Honglin Zhang",
-        "Zhiheng Zheng",
-        "Zhaolu Wang",
-        "Zhuohang Li"
+        "Deheng Zhang",
+        "Letian Shi",
+        "Sayan Deb Sarkar",
+        "Runyi Yang",
+        "Yuqian Fu"
       ],
       "all_authors": [
-        "Xvyuan Liu",
-        "Honglin Zhang",
-        "Zhiheng Zheng",
-        "Zhaolu Wang",
-        "Zhuohang Li",
-        "Jingbo Xu",
-        "Yuwei Du",
-        "Jianjie Fang",
-        "Xin Zhang",
-        "Rongze Tang",
-        "Wentao Jiang",
-        "Zinuo Zhang",
-        "Changxi Wen",
-        "Xinchang Zhang",
-        "Zekai Chen",
-        "Lihong Wang",
-        "Liangwei Qin",
-        "Yiping Ma",
-        "Shuohang Zhang",
-        "Haisheng Su",
-        "Fengli Xu",
-        "Chen Gao",
-        "Wei Wu",
-        "Yong Li"
+        "Deheng Zhang",
+        "Letian Shi",
+        "Sayan Deb Sarkar",
+        "Runyi Yang",
+        "Yuqian Fu",
+        "Lei Sun",
+        "Kanzhi Wu",
+        "Luc Van Gool",
+        "Ajad Chhatkuli",
+        "Danda Pani Paudel"
       ],
       "affiliations": [
         {
-          "name": "Xvyuan Liu",
+          "name": "Deheng Zhang",
           "affiliations": []
         },
         {
-          "name": "Honglin Zhang",
+          "name": "Letian Shi",
           "affiliations": []
         },
         {
-          "name": "Zhiheng Zheng",
+          "name": "Sayan Deb Sarkar",
           "affiliations": []
         },
         {
-          "name": "Zhaolu Wang",
+          "name": "Runyi Yang",
           "affiliations": []
         },
         {
-          "name": "Zhuohang Li",
+          "name": "Yuqian Fu",
           "affiliations": []
         },
         {
-          "name": "Jingbo Xu",
+          "name": "Lei Sun",
           "affiliations": []
         },
         {
-          "name": "Yuwei Du",
+          "name": "Kanzhi Wu",
           "affiliations": []
         },
         {
-          "name": "Jianjie Fang",
+          "name": "Luc Van Gool",
           "affiliations": []
         },
         {
-          "name": "Xin Zhang",
+          "name": "Ajad Chhatkuli",
           "affiliations": []
         },
         {
-          "name": "Rongze Tang",
-          "affiliations": []
-        },
-        {
-          "name": "Wentao Jiang",
-          "affiliations": []
-        },
-        {
-          "name": "Zinuo Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Changxi Wen",
-          "affiliations": []
-        },
-        {
-          "name": "Xinchang Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Zekai Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Lihong Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Liangwei Qin",
-          "affiliations": []
-        },
-        {
-          "name": "Yiping Ma",
-          "affiliations": []
-        },
-        {
-          "name": "Shuohang Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Haisheng Su",
-          "affiliations": []
-        },
-        {
-          "name": "Fengli Xu",
-          "affiliations": []
-        },
-        {
-          "name": "Chen Gao",
-          "affiliations": []
-        },
-        {
-          "name": "Wei Wu",
-          "affiliations": []
-        },
-        {
-          "name": "Yong Li",
+          "name": "Danda Pani Paudel",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
         "多模态"
       ],
@@ -303,864 +169,38 @@
       "identified_orgs": []
     },
     {
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
-      "url": "https://arxiv.org/abs/2612.15424v1",
-      "pdf": "https://arxiv.org/pdf/2612.15424v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Yuanhao Ban",
-        "Hengguang Zhou",
-        "Jiaqi Feng",
-        "Xiaohuan Pei",
-        "Justin Cui"
-      ],
-      "all_authors": [
-        "Yuanhao Ban",
-        "Hengguang Zhou",
-        "Jiaqi Feng",
-        "Xiaohuan Pei",
-        "Justin Cui",
-        "Cho-Jui Hsieh"
-      ],
-      "affiliations": [
-        {
-          "name": "Yuanhao Ban",
-          "affiliations": []
-        },
-        {
-          "name": "Hengguang Zhou",
-          "affiliations": []
-        },
-        {
-          "name": "Jiaqi Feng",
-          "affiliations": []
-        },
-        {
-          "name": "Xiaohuan Pei",
-          "affiliations": []
-        },
-        {
-          "name": "Justin Cui",
-          "affiliations": []
-        },
-        {
-          "name": "Cho-Jui Hsieh",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": [
-        "Google"
-      ]
-    },
-    {
-      "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
-      "abstract": "Vision-language models, or VLMs, now do far more than describe images. They draw pictures and are starting to generate video. We ask whether this visual skill extends to a signal that is normally heard rather than seen, audio. Any audio clip can be turned into a picture called a spectrogram. Time runs from left to right, pitch runs from bottom to top, and loud parts are dark, so every speech sound leaves its own recognizable mark. We introduce SpectroBench, a benchmark of 500 items that tests two abilities, Read and Draw. In Read, a VLM sees only such a spectrogram and must say what was spoken or played. In Draw, a VLM writes code that draws the spectrogram of a requested word, phrase or melody, and we play the drawing back as audio to check whether it is correct. We test six frontier VLMs and find two things. First, VLMs can read audio. For example, given ten options, the four strongest models we test pick the word spoken by a real person 64% to 76% of the time. With no options at all they still name 6% to 11% of the words, so open-ended reading has emerged. However, a 2025 study found VLMs close to random guessing even with four options, which shows how fast these models are improving. Second, VLMs can draw audio, and they draw it far more reliably than they read it. The four strongest models we test recover only about one word in ten when reading a short phrase, but when they draw one, a speech recognizer hears half to four fifths of the words. They also draw melodies with every note in tune, and a VLM composer even draws complete songs with sung lyrics. To the best of our knowledge, this is the first work to show that general-purpose VLMs can both read sound content from spectrograms and draw spectrograms that become intelligible speech and music.",
-      "url": "https://arxiv.org/abs/2612.15377v1",
-      "pdf": "https://arxiv.org/pdf/2612.15377v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Jie Chu",
-        "Ying Wen",
-        "Muning Wen"
-      ],
-      "all_authors": [
-        "Jie Chu",
-        "Ying Wen",
-        "Muning Wen"
-      ],
-      "affiliations": [
-        {
-          "name": "Jie Chu",
-          "affiliations": []
-        },
-        {
-          "name": "Ying Wen",
-          "affiliations": []
-        },
-        {
-          "name": "Muning Wen",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
-      "abstract": "Crop-disease early warning requires predicting infection before symptoms are definitive from asynchronous, heterogeneous agricultural Internet of Things (IoT) observations. Existing approaches often analyze sensing modalities separately, limiting their ability to capture persistent field conditions and uncertain infection timing. We present PRESAGE, a multimodal agricultural IoT framework that predicts the timing of future infection events and connects its warnings to interpretable crop health evidence. PRESAGE combines a hierarchical hidden semi Markov model (HDP-HSMM), that identifies recurring field conditions and their duration, with a long-context transformer backbone that learns how these conditions evolve alongside observations. We further introduce a trajectory matcher that identifies recurrent state and risk patterns, with separate language adapters translating matched signatures into evidence based scouting and confirmation recommendations. Evaluation on paired infection-enabled and disabled crop simulations shows improved prediction over structured-input and frozen-backbone baselines. Our adapted model achieves average precision (AP) of 0.698 and 0.894 at one- and ten-day prediction horizons, respectively, with 68.2% ten-day sensitivity under a 5% false-alert budget. These results show the potential of multimodal temporal modeling for crop-disease early warning, with interpretable evidence to guide targeted scouting and confirmation.",
-      "url": "https://arxiv.org/abs/2612.15360v1",
-      "pdf": "https://arxiv.org/pdf/2612.15360v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Juan Esteban Vargas",
-        "Adam Piaseczny",
-        "Seohyun Lee",
-        "Mehdi Karbalayghareh",
-        "Jiangshan Wang"
-      ],
-      "all_authors": [
-        "Juan Esteban Vargas",
-        "Adam Piaseczny",
-        "Seohyun Lee",
-        "Mehdi Karbalayghareh",
-        "Jiangshan Wang",
-        "Andrew D. Balmos",
-        "Amit Kumar Barui",
-        "Aaron C. Ault",
-        "Lia A. Stanciu",
-        "Mohit S. Verma",
-        "David J. Love",
-        "James V. Krogmeier",
-        "Christopher G. Brinton"
-      ],
-      "affiliations": [
-        {
-          "name": "Juan Esteban Vargas",
-          "affiliations": []
-        },
-        {
-          "name": "Adam Piaseczny",
-          "affiliations": []
-        },
-        {
-          "name": "Seohyun Lee",
-          "affiliations": []
-        },
-        {
-          "name": "Mehdi Karbalayghareh",
-          "affiliations": []
-        },
-        {
-          "name": "Jiangshan Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Andrew D. Balmos",
-          "affiliations": []
-        },
-        {
-          "name": "Amit Kumar Barui",
-          "affiliations": []
-        },
-        {
-          "name": "Aaron C. Ault",
-          "affiliations": []
-        },
-        {
-          "name": "Lia A. Stanciu",
-          "affiliations": []
-        },
-        {
-          "name": "Mohit S. Verma",
-          "affiliations": []
-        },
-        {
-          "name": "David J. Love",
-          "affiliations": []
-        },
-        {
-          "name": "James V. Krogmeier",
-          "affiliations": []
-        },
-        {
-          "name": "Christopher G. Brinton",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-      "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.   To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments.   We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
-      "url": "https://arxiv.org/abs/2612.15352v1",
-      "pdf": "https://arxiv.org/pdf/2612.15352v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Jiaji Deng",
-        "Hao Chen",
-        "Yue Wu",
-        "Zhaoyang Liu",
-        "Bolin Ding"
-      ],
-      "all_authors": [
-        "Jiaji Deng",
-        "Hao Chen",
-        "Yue Wu",
-        "Zhaoyang Liu",
-        "Bolin Ding"
-      ],
-      "affiliations": [
-        {
-          "name": "Jiaji Deng",
-          "affiliations": []
-        },
-        {
-          "name": "Hao Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Yue Wu",
-          "affiliations": []
-        },
-        {
-          "name": "Zhaoyang Liu",
-          "affiliations": []
-        },
-        {
-          "name": "Bolin Ding",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
-      "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
-      "url": "https://arxiv.org/abs/2612.15351v1",
-      "pdf": "https://arxiv.org/pdf/2612.15351v1",
+      "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+      "abstract": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivating a single policy that generalizes across morphologies and transfers zero-shot to unseen humanoids. Prior cross-embodiment methods train one conditioned policy on real or generated bodies to absorb all variation across robots. However, humanoids differ not only in the physical properties that govern motion, but also in arbitrary interface conventions such as action scaling, reference frames, and default poses. When left unaligned, these conventions become entangled with real dynamics, impeding zero-shot transfer to unseen humanoids. We present CanonMimic, which maps observations, actions, and body descriptions into a canonical interface where every quantity carries a consistent physical meaning across humanoids, isolating genuine physical differences. Built on this canonical interface, we combine procedural body generation across physical properties and joint layouts with a morphology-conditioned policy trained through a differentiable world model. On 16 unseen humanoids, CanonMimic reaches 94.4% zero-shot tracking success, compared with 69.9% for a morphology-conditioned baseline trained on the same bodies.",
+      "url": "https://arxiv.org/abs/2612.17317v1",
+      "pdf": "https://arxiv.org/pdf/2612.17317v1",
       "categories": [
         "cs.RO"
       ],
       "authors": [
-        "Fan Yang",
-        "Ziqian Wang",
-        "Jialan Wu",
-        "Dmitry Berenson"
+        "Gaoxiang Zhao",
+        "Geng Chen",
+        "Lingjie Liu"
       ],
       "all_authors": [
-        "Fan Yang",
-        "Ziqian Wang",
-        "Jialan Wu",
-        "Dmitry Berenson"
+        "Gaoxiang Zhao",
+        "Geng Chen",
+        "Lingjie Liu"
       ],
       "affiliations": [
         {
-          "name": "Fan Yang",
+          "name": "Gaoxiang Zhao",
           "affiliations": []
         },
         {
-          "name": "Ziqian Wang",
+          "name": "Geng Chen",
           "affiliations": []
         },
         {
-          "name": "Jialan Wu",
-          "affiliations": []
-        },
-        {
-          "name": "Dmitry Berenson",
+          "name": "Lingjie Liu",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
-      "abstract": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific topical knowledge gaps where the solver struggles, leading to training bottlenecks. To this end, we propose C-Vis, a framework that steers VLM self-evolution via autonomous curriculum synthesis. First, a curriculum scheduler evaluates the current solver on a separate probe set. It then allocates the data generation budget across topics and difficulty levels, prioritizing weaker tasks while adjusting the difficulty distribution based on performance dynamics. Second, to scalably generate data matching the curriculum without external labels or models, a data synthesis pipeline comprising a proposer and a coder, both built on the same backbone VLM as the solver, jointly produces targeted image-QA pairs. The proposer outlines an image and a matching question, while the coder renders the visual content via executable plotting code. Experiments across seven multimodal reasoning benchmarks show that C-Vis consistently outperforms strong self-evolution baselines, and achieves performance comparable to supervised reinforcement learning methods while incurring lower training costs.",
-      "url": "https://arxiv.org/abs/2612.15338v1",
-      "pdf": "https://arxiv.org/pdf/2612.15338v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "authors": [
-        "Shenglang Zhang",
-        "Xiang Ding",
-        "Zhongjian Qiao",
-        "Yaoyu Chang",
-        "Junxi Huang"
-      ],
-      "all_authors": [
-        "Shenglang Zhang",
-        "Xiang Ding",
-        "Zhongjian Qiao",
-        "Yaoyu Chang",
-        "Junxi Huang",
-        "Linghua Zhang",
-        "Lingfeng Li",
-        "Yan Huang",
-        "Shuang Qiu"
-      ],
-      "affiliations": [
-        {
-          "name": "Shenglang Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Xiang Ding",
-          "affiliations": []
-        },
-        {
-          "name": "Zhongjian Qiao",
-          "affiliations": []
-        },
-        {
-          "name": "Yaoyu Chang",
-          "affiliations": []
-        },
-        {
-          "name": "Junxi Huang",
-          "affiliations": []
-        },
-        {
-          "name": "Linghua Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Lingfeng Li",
-          "affiliations": []
-        },
-        {
-          "name": "Yan Huang",
-          "affiliations": []
-        },
-        {
-          "name": "Shuang Qiu",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-      "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and explore two fundamental questions: what calibration data should be used, and how should it be used across heterogeneous VLM modules? Specifically, across five VLM backbones spanning frozen and multimodally adapted language models, representative pruning families, and four evaluation benchmarks, we establish three key findings. First, task matching is an unreliable calibration-source heuristic. Input-representation proximity to the evaluation data does not predict post-pruning activation fidelity. Second, joint and factorized calibration are not interchangeable. A shared multimodal stream favors visual-token fidelity at the expense of textual representations, and the preferred stream is governed by whether the language model underwent multimodal adaptation during training. Third, factorization exposes asymmetric source requirements across modules that source diversity alone cannot explain. The vision encoder remains broadly robust across natural-image sources and visual domain shifts, whereas the language model degrades with generic web text and benefits from text that preserves visually grounded linguistic structure. Overall, our study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
-      "url": "https://arxiv.org/abs/2612.15336v1",
-      "pdf": "https://arxiv.org/pdf/2612.15336v1",
-      "categories": [
-        "cs.CV",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "Hanyun Cui",
-        "Fansen Meng",
-        "Yuan Meng",
-        "Yufeng Yao",
-        "Kangye Ji"
-      ],
-      "all_authors": [
-        "Hanyun Cui",
-        "Fansen Meng",
-        "Yuan Meng",
-        "Yufeng Yao",
-        "Kangye Ji",
-        "Zhi Wang"
-      ],
-      "affiliations": [
-        {
-          "name": "Hanyun Cui",
-          "affiliations": []
-        },
-        {
-          "name": "Fansen Meng",
-          "affiliations": []
-        },
-        {
-          "name": "Yuan Meng",
-          "affiliations": []
-        },
-        {
-          "name": "Yufeng Yao",
-          "affiliations": []
-        },
-        {
-          "name": "Kangye Ji",
-          "affiliations": []
-        },
-        {
-          "name": "Zhi Wang",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-      "abstract": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capabilities: (1) Open-ended agentic world construction: from a single photo, monocular video, natural language, or multimodal input, our Agentic World Model equips foundation multimodal language models with geometric perception and deterministic verification tools to construct, refine, and expand physically grounded 3D worlds as users explore. (2) Live in-process interactive editing: it supports live editing during real-time physics and causal neural streaming, unifying versioned state updates, guarded language control, on-the-fly articulation, embodied manipulation, and visual re-anchoring without interrupting simulation. (3) Data-aligned real-time neural rendering: backed by a multi-source data engine uniting 3D engine capture, video-to-3D white-box reconstruction, multimodal filtering, and evidence-grounded recaptioning, our geometry-conditioned Render World Model is distilled into a few-step causal streaming renderer with adaptive KV-cache management exceeding 30 FPS. (4) Scalable multi-agent interaction and memory: centralized authoritative simulation with parallel per-view rendering and hierarchical structured memory preserves cross-view coherence. Validated in an end-to-end streaming runtime across unbounded-horizon rollouts and single-photo reconstructions, WorldScape 3.0 lays a practical foundation for interactive entertainment, content creation, and embodied AI.",
-      "url": "https://arxiv.org/abs/2612.15307v1",
-      "pdf": "https://arxiv.org/pdf/2612.15307v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "authors": [
-        "Jianjie Fang",
-        "Xin Zhang",
-        "Peizhi Tang",
-        "Zhiheng Zheng",
-        "Zhaolu Wang"
-      ],
-      "all_authors": [
-        "Jianjie Fang",
-        "Xin Zhang",
-        "Peizhi Tang",
-        "Zhiheng Zheng",
-        "Zhaolu Wang",
-        "Ziyou Wang",
-        "Liangwei Qin",
-        "Lizhi Sun",
-        "Rongze Tang",
-        "Yuhao Shi",
-        "Jiacheng Xu",
-        "Xuyuan Liu",
-        "Honglin Zhang",
-        "Hongjin Chen",
-        "Haisheng Su",
-        "Chen Gao",
-        "Xinlei Chen",
-        "Wei Wu",
-        "Yong Li"
-      ],
-      "affiliations": [
-        {
-          "name": "Jianjie Fang",
-          "affiliations": []
-        },
-        {
-          "name": "Xin Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Peizhi Tang",
-          "affiliations": []
-        },
-        {
-          "name": "Zhiheng Zheng",
-          "affiliations": []
-        },
-        {
-          "name": "Zhaolu Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Ziyou Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Liangwei Qin",
-          "affiliations": []
-        },
-        {
-          "name": "Lizhi Sun",
-          "affiliations": []
-        },
-        {
-          "name": "Rongze Tang",
-          "affiliations": []
-        },
-        {
-          "name": "Yuhao Shi",
-          "affiliations": []
-        },
-        {
-          "name": "Jiacheng Xu",
-          "affiliations": []
-        },
-        {
-          "name": "Xuyuan Liu",
-          "affiliations": []
-        },
-        {
-          "name": "Honglin Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Hongjin Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Haisheng Su",
-          "affiliations": []
-        },
-        {
-          "name": "Chen Gao",
-          "affiliations": []
-        },
-        {
-          "name": "Xinlei Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Wei Wu",
-          "affiliations": []
-        },
-        {
-          "name": "Yong Li",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "世界模型",
-        "多模态",
-        "Agent",
-        "具身智能"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "abstract": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to $22\\times$ less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
-      "url": "https://arxiv.org/abs/2612.15277v1",
-      "pdf": "https://arxiv.org/pdf/2612.15277v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Hanyang Yu",
-        "Haitao Lin",
-        "Qijin She",
-        "Wun Lam Yeung",
-        "Yu Liu"
-      ],
-      "all_authors": [
-        "Hanyang Yu",
-        "Haitao Lin",
-        "Qijin She",
-        "Wun Lam Yeung",
-        "Yu Liu",
-        "Yutong Wang",
-        "Jingbo Zhang",
-        "Zeyu Huang",
-        "He Zhang",
-        "Zeming Li",
-        "Ping Tan"
-      ],
-      "affiliations": [
-        {
-          "name": "Hanyang Yu",
-          "affiliations": []
-        },
-        {
-          "name": "Haitao Lin",
-          "affiliations": []
-        },
-        {
-          "name": "Qijin She",
-          "affiliations": []
-        },
-        {
-          "name": "Wun Lam Yeung",
-          "affiliations": []
-        },
-        {
-          "name": "Yu Liu",
-          "affiliations": []
-        },
-        {
-          "name": "Yutong Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Jingbo Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Zeyu Huang",
-          "affiliations": []
-        },
-        {
-          "name": "He Zhang",
-          "affiliations": []
-        },
-        {
-          "name": "Zeming Li",
-          "affiliations": []
-        },
-        {
-          "name": "Ping Tan",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-      "abstract": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.",
-      "url": "https://arxiv.org/abs/2612.15254v1",
-      "pdf": "https://arxiv.org/pdf/2612.15254v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "authors": [
-        "Bingxi Liu",
-        "Hao Chen",
-        "Xuanyi Li",
-        "Junning Qiu",
-        "An Li"
-      ],
-      "all_authors": [
-        "Bingxi Liu",
-        "Hao Chen",
-        "Xuanyi Li",
-        "Junning Qiu",
-        "An Li",
-        "Ziyin Yue",
-        "Bowen Gong",
-        "Chenxu Wang",
-        "Qianer Li",
-        "Huaqi Tao",
-        "Shuixin Luo",
-        "Yang Wang",
-        "Yiqun Wang",
-        "Hong Zhang"
-      ],
-      "affiliations": [
-        {
-          "name": "Bingxi Liu",
-          "affiliations": []
-        },
-        {
-          "name": "Hao Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Xuanyi Li",
-          "affiliations": []
-        },
-        {
-          "name": "Junning Qiu",
-          "affiliations": []
-        },
-        {
-          "name": "An Li",
-          "affiliations": []
-        },
-        {
-          "name": "Ziyin Yue",
-          "affiliations": []
-        },
-        {
-          "name": "Bowen Gong",
-          "affiliations": []
-        },
-        {
-          "name": "Chenxu Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Qianer Li",
-          "affiliations": []
-        },
-        {
-          "name": "Huaqi Tao",
-          "affiliations": []
-        },
-        {
-          "name": "Shuixin Luo",
-          "affiliations": []
-        },
-        {
-          "name": "Yang Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Yiqun Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Hong Zhang",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
-      "abstract": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld.",
-      "url": "https://arxiv.org/abs/2612.15249v1",
-      "pdf": "https://arxiv.org/pdf/2612.15249v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "Jiakang Yu",
-        "Yun Chen",
-        "Jian Yang",
-        "Pinyan Lu",
-        "Guanhua Chen"
-      ],
-      "all_authors": [
-        "Jiakang Yu",
-        "Yun Chen",
-        "Jian Yang",
-        "Pinyan Lu",
-        "Guanhua Chen"
-      ],
-      "affiliations": [
-        {
-          "name": "Jiakang Yu",
-          "affiliations": []
-        },
-        {
-          "name": "Yun Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Jian Yang",
-          "affiliations": []
-        },
-        {
-          "name": "Pinyan Lu",
-          "affiliations": []
-        },
-        {
-          "name": "Guanhua Chen",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
         "世界模型"
       ],
@@ -1177,120 +217,947 @@
       "identified_orgs": []
     },
     {
-      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
-      "abstract": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.",
-      "url": "https://arxiv.org/abs/2612.15228v1",
-      "pdf": "https://arxiv.org/pdf/2612.15228v1",
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "abstract": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.",
+      "url": "https://arxiv.org/abs/2612.17316v1",
+      "pdf": "https://arxiv.org/pdf/2612.17316v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Gayatri Deshmukh",
+        "Onkar Susladkar",
+        "Kiet A. Nguyen",
+        "Muntasir Wahed",
+        "Halil Ertugrul Aktas"
+      ],
+      "all_authors": [
+        "Gayatri Deshmukh",
+        "Onkar Susladkar",
+        "Kiet A. Nguyen",
+        "Muntasir Wahed",
+        "Halil Ertugrul Aktas",
+        "Gorkem Durak",
+        "Ismini Lourentzou",
+        "Ulas Bagci"
+      ],
+      "affiliations": [
+        {
+          "name": "Gayatri Deshmukh",
+          "affiliations": []
+        },
+        {
+          "name": "Onkar Susladkar",
+          "affiliations": []
+        },
+        {
+          "name": "Kiet A. Nguyen",
+          "affiliations": []
+        },
+        {
+          "name": "Muntasir Wahed",
+          "affiliations": []
+        },
+        {
+          "name": "Halil Ertugrul Aktas",
+          "affiliations": []
+        },
+        {
+          "name": "Gorkem Durak",
+          "affiliations": []
+        },
+        {
+          "name": "Ismini Lourentzou",
+          "affiliations": []
+        },
+        {
+          "name": "Ulas Bagci",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态",
+        "大模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "abstract": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. We test generators grouped by where reasoning can happen: in the denoiser, in a vision-language encoder, or in written text. Only one model solves text and visual math, and it does so by reasoning in text and rewriting the task into an instruction that states the answer; all others, including a unified model with its thinking mode on, solve almost nothing. Yet the same models draw a given answer most of the time, and one model's thinking trace states the correct answer for 28% of numeric problems while its image shows none of them; the successful model draws the value its rewritten instruction states in 98% of filled answer boxes. Apparent solving in pixels is mostly a shortcut: models solve the mazes whose path follows the outer corridor and few others, and given the full solution they still cannot draw ARC grids or Queens boards. Today's generators reason in words, not pixels, and fail most at carrying the answer from words to the image.",
+      "url": "https://arxiv.org/abs/2612.17285v1",
+      "pdf": "https://arxiv.org/pdf/2612.17285v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng",
+        "Yuhang Gan",
+        "Xin Eric Wang"
+      ],
+      "all_authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng",
+        "Yuhang Gan",
+        "Xin Eric Wang"
+      ],
+      "affiliations": [
+        {
+          "name": "Qianqi Yan",
+          "affiliations": []
+        },
+        {
+          "name": "Jinru Han",
+          "affiliations": []
+        },
+        {
+          "name": "Kaizhi Zheng",
+          "affiliations": []
+        },
+        {
+          "name": "Yuhang Gan",
+          "affiliations": []
+        },
+        {
+          "name": "Xin Eric Wang",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "abstract": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "pdf": "https://arxiv.org/pdf/2612.17284v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "all_authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "affiliations": [
+        {
+          "name": "Jessica Bader",
+          "affiliations": []
+        },
+        {
+          "name": "Mateusz Pach",
+          "affiliations": []
+        },
+        {
+          "name": "Serge Belongie",
+          "affiliations": []
+        },
+        {
+          "name": "Bartosz Zieliński",
+          "affiliations": []
+        },
+        {
+          "name": "Dawid Rymarczyk",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "世界模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+      "url": "https://arxiv.org/abs/2612.17246v1",
+      "pdf": "https://arxiv.org/pdf/2612.17246v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi",
+        "Chenhang Cui",
+        "Yixin Xiang"
+      ],
+      "all_authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi",
+        "Chenhang Cui",
+        "Yixin Xiang",
+        "Yue Feng",
+        "Shuyi Miao",
+        "Jian Yu",
+        "Xiaohao Liu",
+        "Jinhe Bi",
+        "Pengyang Shao",
+        "Yanpeng Sun",
+        "Xiaobo Xia",
+        "Tat-Seng Chua"
+      ],
+      "affiliations": [
+        {
+          "name": "Fei Shen",
+          "affiliations": []
+        },
+        {
+          "name": "Linrui Xu",
+          "affiliations": []
+        },
+        {
+          "name": "Chuancheng Shi",
+          "affiliations": []
+        },
+        {
+          "name": "Chenhang Cui",
+          "affiliations": []
+        },
+        {
+          "name": "Yixin Xiang",
+          "affiliations": []
+        },
+        {
+          "name": "Yue Feng",
+          "affiliations": []
+        },
+        {
+          "name": "Shuyi Miao",
+          "affiliations": []
+        },
+        {
+          "name": "Jian Yu",
+          "affiliations": []
+        },
+        {
+          "name": "Xiaohao Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Jinhe Bi",
+          "affiliations": []
+        },
+        {
+          "name": "Pengyang Shao",
+          "affiliations": []
+        },
+        {
+          "name": "Yanpeng Sun",
+          "affiliations": []
+        },
+        {
+          "name": "Xiaobo Xia",
+          "affiliations": []
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "世界模型",
+        "大模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+      "abstract": "Reconstructing human activity from a single photograph requires understanding of both scene geometry and the interactions between people and their surroundings. Due to monocular ambiguity, a reconstruction can agree with the source image while leaving a person floating above a seat or reaching past an object in depth. We introduce PRIMA, a system that reconstructs editable holistic 3D scenes with separate objects and articulated people, organized around an interaction scene graph. A multi-modal agent infers person--object relations, each identifying a target entity and regions of the human body surface. These relations provide a shared specification for geometric optimization, agentic editing, and candidate assessment. A contact solver proposes bounded body updates, while an editing agent addresses unresolved checks by revising people, objects, and scene appearance. Candidate scenes are assessed against fixed criteria using geometric contact measurements and system-rendered multi-view evidence. On PROX and HOI-M3, PRIMA achieves contact F1 scores of 0.44 and 0.66, representing relative improvement by 22% and 50% over strongest baselines. Comparisons from a shared initialization show complementary benefits from relation-driven contact optimization and agentic refinement. The resulting scenes support reposing, relighting, material editing, and composition across reconstructions, enabling diverse downstream applications.",
+      "url": "https://arxiv.org/abs/2612.17240v1",
+      "pdf": "https://arxiv.org/pdf/2612.17240v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuxuan Xue",
+        "Pradyumna YM",
+        "Margaret Kostyrko",
+        "Shaofeng Yin",
+        "Kai Xu"
+      ],
+      "all_authors": [
+        "Yuxuan Xue",
+        "Pradyumna YM",
+        "Margaret Kostyrko",
+        "Shaofeng Yin",
+        "Kai Xu",
+        "Gerard Pons-Moll",
+        "Haiwen Feng"
+      ],
+      "affiliations": [
+        {
+          "name": "Yuxuan Xue",
+          "affiliations": []
+        },
+        {
+          "name": "Pradyumna YM",
+          "affiliations": []
+        },
+        {
+          "name": "Margaret Kostyrko",
+          "affiliations": []
+        },
+        {
+          "name": "Shaofeng Yin",
+          "affiliations": []
+        },
+        {
+          "name": "Kai Xu",
+          "affiliations": []
+        },
+        {
+          "name": "Gerard Pons-Moll",
+          "affiliations": []
+        },
+        {
+          "name": "Haiwen Feng",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态",
+        "Agent"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+      "url": "https://arxiv.org/abs/2612.17206v1",
+      "pdf": "https://arxiv.org/pdf/2612.17206v1",
       "categories": [
         "cs.RO"
       ],
       "authors": [
-        "Weimin Ouyang",
-        "Jixian Wu",
-        "Ziyi Wang",
-        "Yi Zhang",
-        "Xiaobao Wei"
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang"
       ],
       "all_authors": [
-        "Weimin Ouyang",
-        "Jixian Wu",
-        "Ziyi Wang",
-        "Yi Zhang",
-        "Xiaobao Wei",
-        "Hao Jiang",
-        "Bohua Zhang",
-        "Yichen Guo",
-        "Sixiang Chen",
-        "Zhimo Song",
-        "Shilong Zou",
-        "Haoran Li",
-        "Yang Ding",
-        "Meihao Fan",
-        "Tinghao Wang",
-        "Zhiyuan Qin",
-        "Xiaozhu Ju",
-        "Jian Tang",
-        "Shanghang Zhang"
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Di Xu",
+        "Shizhou Zhang"
       ],
       "affiliations": [
         {
-          "name": "Weimin Ouyang",
+          "name": "Le Liu",
           "affiliations": []
         },
         {
-          "name": "Jixian Wu",
+          "name": "Yuhang Yang",
           "affiliations": []
         },
         {
-          "name": "Ziyi Wang",
+          "name": "Xuan Gao",
           "affiliations": []
         },
         {
-          "name": "Yi Zhang",
+          "name": "Zefan Tian",
           "affiliations": []
         },
         {
-          "name": "Xiaobao Wei",
+          "name": "Yiheng Zhang",
           "affiliations": []
         },
         {
-          "name": "Hao Jiang",
+          "name": "Yuteng Ye",
           "affiliations": []
         },
         {
-          "name": "Bohua Zhang",
+          "name": "Xueqiang Lv",
           "affiliations": []
         },
         {
-          "name": "Yichen Guo",
+          "name": "Di Xu",
           "affiliations": []
         },
         {
-          "name": "Sixiang Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Zhimo Song",
-          "affiliations": []
-        },
-        {
-          "name": "Shilong Zou",
-          "affiliations": []
-        },
-        {
-          "name": "Haoran Li",
-          "affiliations": []
-        },
-        {
-          "name": "Yang Ding",
-          "affiliations": []
-        },
-        {
-          "name": "Meihao Fan",
-          "affiliations": []
-        },
-        {
-          "name": "Tinghao Wang",
-          "affiliations": []
-        },
-        {
-          "name": "Zhiyuan Qin",
-          "affiliations": []
-        },
-        {
-          "name": "Xiaozhu Ju",
-          "affiliations": []
-        },
-        {
-          "name": "Jian Tang",
-          "affiliations": []
-        },
-        {
-          "name": "Shanghang Zhang",
+          "name": "Shizhou Zhang",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态",
+        "大模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+      "abstract": "Surgical scene understanding is essential for training junior surgeons and supporting decision-making in surgical robotics. Advances in multimodal large language models (MLLMs) have driven the development of surgical video question answering (VQA). However, existing methods typically map a video-question pair directly to an answer through a single black-box forward pass, leaving visual evidence selection, evidence auditing, and reasoning hidden within opaque internal representations. Post-hoc explanations may expose plausible evidence after prediction, but they neither verify whether a correct answer is grounded in faithful evidence nor allow audited evidence to guide answer generation. To address this problem, we propose SEAL (Surgical Evidence Auditing pipeLine), an explicit evidence-bottleneck pipeline that decomposes the video-to-answer process into three auditable stages. First, we transform the original visual representations of surgical video clips into structured semantic evidence and task-specialized feature groups. Next, a question-aware evidence auditing module audits this evidence at both the semantic and feature levels, assessing the relevance, reliability, and feature utility of each piece of evidence for the current question and generating an inspectable structure cue. Finally, the VLM generates answers under the joint guidance of the visual clip and the audited structure cue. The structure cue is produced before the answer and directly participates in answer generation. Experiments on CataractVQA and PSI-AVA show that SEAL consistently improves overall performance, outperforming the strongest fine-tuned baselines by up to 7.74 percentage points in Overall Accuracy and 11.48 percentage points in Overall F1, while remaining effective across different answer models and input modalities, demonstrating its applicability to different surgical datasets and question taxonomies.",
+      "url": "https://arxiv.org/abs/2612.17180v1",
+      "pdf": "https://arxiv.org/pdf/2612.17180v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Naixuan Huang",
+        "Huihui Fang",
+        "Ziyuan Yang",
+        "Si Yong Yeo",
+        "Zhiqi Shen"
+      ],
+      "all_authors": [
+        "Naixuan Huang",
+        "Huihui Fang",
+        "Ziyuan Yang",
+        "Si Yong Yeo",
+        "Zhiqi Shen"
+      ],
+      "affiliations": [
+        {
+          "name": "Naixuan Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Huihui Fang",
+          "affiliations": []
+        },
+        {
+          "name": "Ziyuan Yang",
+          "affiliations": []
+        },
+        {
+          "name": "Si Yong Yeo",
+          "affiliations": []
+        },
+        {
+          "name": "Zhiqi Shen",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态",
+        "大模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+      "abstract": "Agent performance increasingly depends on the ability to understand, select and reuse external skills. Recent skill routing methods begin to equip agents with suitable skills by encoding each skill into textual representations, and then retrieving the most relevant skill for a given user request. However, text-only skills may be insufficient enough to capture the full information required for agent execution. Particularly, for multimodal tasks, this text-only format weakens retrieval signals and limits the ability of multimodal agents to select skills grounded in visual context. Despite recent progress in skill routing, learning to retrieve multimodal skills for agents remains largely unexplored. To address this gap, we introduce MM-SkillBench, a large-scale multimodal skill benchmark. MM-SkillBench contains 34,421 training samples of multimodal skill and 500 evaluation queries across 13 diverse categories. To support multimodal skill retrieval, we first equip each skill with visual skill card, textual skill summary and schema, structuring its intent, inputs, outputs, constraints, execution flow, and visual semantics in a retrieval-friendly form. we then identify skill samples that require multimodal queries, such as requests involving screenshots, visual examples, or image-grounded observations, and synthesize corresponding queries with visual inputs for these samples. Building on this benchmark, we propose MM-SkillRouter, the first skill router for multimodal agents. MM-SkillRouter first retrieves candidate skills leveraging multimodal skill representations and then reranks them for fine-grained query-skill matching. Experiments show that multimodal skill formulation provide additional stronger skill representations and offer a practical path toward more accurate skill routing for multimodal agents. Project page: https://github.com/HiDream-ai/MM-SkillRouter.",
+      "url": "https://arxiv.org/abs/2612.17174v1",
+      "pdf": "https://arxiv.org/pdf/2612.17174v1",
+      "categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "authors": [
+        "Siqi Wan",
+        "Jingwen Chen",
+        "Yehao Li",
+        "Yingwei Pan",
+        "Ting Yao"
+      ],
+      "all_authors": [
+        "Siqi Wan",
+        "Jingwen Chen",
+        "Yehao Li",
+        "Yingwei Pan",
+        "Ting Yao",
+        "Tao Mei"
+      ],
+      "affiliations": [
+        {
+          "name": "Siqi Wan",
+          "affiliations": []
+        },
+        {
+          "name": "Jingwen Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Yehao Li",
+          "affiliations": []
+        },
+        {
+          "name": "Yingwei Pan",
+          "affiliations": []
+        },
+        {
+          "name": "Ting Yao",
+          "affiliations": []
+        },
+        {
+          "name": "Tao Mei",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "url": "https://arxiv.org/abs/2612.17172v1",
+      "pdf": "https://arxiv.org/pdf/2612.17172v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang"
+      ],
+      "all_authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "affiliations": [
+        {
+          "name": "Ruiyang Si",
+          "affiliations": []
+        },
+        {
+          "name": "Guodong Lv",
+          "affiliations": []
+        },
+        {
+          "name": "Jiayu Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Haoqing Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Xiaoyi Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Kewei Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Feixiang Ruan",
+          "affiliations": []
+        },
+        {
+          "name": "Yintianrun Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Yufan Deng",
+          "affiliations": []
+        },
+        {
+          "name": "Yichen Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Xu Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Ye Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Yihao Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Hao Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Shukai Gong",
+          "affiliations": []
+        },
+        {
+          "name": "Duomin Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Haiwen Feng",
+          "affiliations": []
+        },
+        {
+          "name": "Xiuyu Li",
+          "affiliations": []
+        },
+        {
+          "name": "Zhen Dong",
+          "affiliations": []
+        },
+        {
+          "name": "Daquan Zhou",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+      "abstract": "Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, and failure detection. However, existing vision-language reward models typically train on coarse temporal or terminal labels that leave intermediate physical interactions unsupervised, causing RGB-only estimators to conflate elapsed arm motion with genuine goal progress and miss low-motion contact milestones. We present TouchMeter, an event-aware reward model that grounds instruction-conditioned task progress in physical interaction events. We curate 3.84M manipulation records with structured video descriptions, 1.50M event-indexed records, and 5.3M multimodal pretraining windows, extracting interaction keyframes from optical tactile changes when available and normalized gripper transitions otherwise. Through modality-subset pretraining over visual, tactile, and gripper-state streams, our Tactile Bridge Encoder (TBE) captures fine contact physics with touch while preserving an interaction-grounded visual branch for RGB-only inference. Built on a 4B multimodal backbone, TouchMeter fuses frozen TBE tokens with visual history to jointly predict task progress, interaction keyframes, and next-event countdowns. Frozen TBE leads all five tactile perception metrics and UniVTAC policy transfer; under RGB-only inference, TouchMeter attains 0.95 OOD VOC-last and 0.74 OOD Kendall's $τ_a$ on RBM-EVAL and 90.77% Top-1 accuracy on language-video matching, while optical tactile cues yield 3.0-3.8x stronger low-motion grasp gains and consistent offline and online policy improvements on LIBERO and UniVTAC. We will release our models, code, and datasets to support future contact-aware robotic reward modeling.",
+      "url": "https://arxiv.org/abs/2612.17163v1",
+      "pdf": "https://arxiv.org/pdf/2612.17163v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Zijian Wu",
+        "Mazeyu Ji",
+        "Yuelei Li",
+        "Xinglei Yu",
+        "Qiming Qiu"
+      ],
+      "all_authors": [
+        "Zijian Wu",
+        "Mazeyu Ji",
+        "Yuelei Li",
+        "Xinglei Yu",
+        "Qiming Qiu",
+        "Zhongyuan Bao",
+        "Shengzhe Gan",
+        "Haowen Gong",
+        "Xun Cao",
+        "Hao Zhu",
+        "Fangneng Zhan"
+      ],
+      "affiliations": [
+        {
+          "name": "Zijian Wu",
+          "affiliations": []
+        },
+        {
+          "name": "Mazeyu Ji",
+          "affiliations": []
+        },
+        {
+          "name": "Yuelei Li",
+          "affiliations": []
+        },
+        {
+          "name": "Xinglei Yu",
+          "affiliations": []
+        },
+        {
+          "name": "Qiming Qiu",
+          "affiliations": []
+        },
+        {
+          "name": "Zhongyuan Bao",
+          "affiliations": []
+        },
+        {
+          "name": "Shengzhe Gan",
+          "affiliations": []
+        },
+        {
+          "name": "Haowen Gong",
+          "affiliations": []
+        },
+        {
+          "name": "Xun Cao",
+          "affiliations": []
+        },
+        {
+          "name": "Hao Zhu",
+          "affiliations": []
+        },
+        {
+          "name": "Fangneng Zhan",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "abstract": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world model that jointly generates multi-view video and explicit entity states. Shared-state diffusion represents each entity as a token in a shared state row and denoises these tokens together with the video in one network. This formulation couples physical dynamics with visual synthesis, grounds all views in a common world state, and enables state readout and editing throughout a rollout. Shared-state distillation combines flow-map learning with on-policy distribution matching to produce video and state in a single step, and aligns every view with the generated state. On four-player Rocket League, our method achieves state-of-the-art performance, and its one-step model runs in real time while surpassing every compared method in visual quality, control, and cross-view consistency and giving the best one-minute rollouts. Edits of the generated state carry over to all four views, and experiments on Counter-Strike 2 show that the same design transfers to a second multiplayer game.",
+      "url": "https://arxiv.org/abs/2612.17162v1",
+      "pdf": "https://arxiv.org/pdf/2612.17162v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "all_authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "affiliations": [
+        {
+          "name": "Guian Fang",
+          "affiliations": []
+        },
+        {
+          "name": "Dongyue Lu",
+          "affiliations": []
+        },
+        {
+          "name": "Shengju Qian",
+          "affiliations": []
+        },
+        {
+          "name": "Xin Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Mike Zheng Shou",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "世界模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Real-Time VLAs with World Model Foresight",
+      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "url": "https://arxiv.org/abs/2612.17132v1",
+      "pdf": "https://arxiv.org/pdf/2612.17132v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui"
+      ],
+      "all_authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "affiliations": [
+        {
+          "name": "Kangye Ji",
+          "affiliations": []
+        },
+        {
+          "name": "Lei Bai",
+          "affiliations": []
+        },
+        {
+          "name": "Huanan Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Ye Li",
+          "affiliations": []
+        },
+        {
+          "name": "Hanyun Cui",
+          "affiliations": []
+        },
+        {
+          "name": "Liuyang Song",
+          "affiliations": []
+        },
+        {
+          "name": "Chenglei Wu",
+          "affiliations": []
+        },
+        {
+          "name": "Hongbo Zhang",
+          "affiliations": []
+        },
+        {
+          "name": "Yuan Meng",
+          "affiliations": []
+        },
+        {
+          "name": "Zhi Wang",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
       "matched_topics": [
         "世界模型",
         "多模态"
@@ -1308,95 +1175,328 @@
       "identified_orgs": []
     },
     {
-      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-      "abstract": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
-      "url": "https://arxiv.org/abs/2612.15210v1",
-      "pdf": "https://arxiv.org/pdf/2612.15210v1",
+      "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+      "abstract": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse autoencoders recover cross-modal features selective for the same object category in image patches and caption tokens. To identify and evaluate these features, we introduce an annotation-grounded method that measures visual and textual category selectivity separately using human-annotated bounding boxes and captions. We evaluate seven models from three families, including instruction-tuned and pretrained checkpoints, on three datasets. In every model, cross-modal features are found for over 90% of the object categories in each dataset. Independent of training modalities, even with single modalities only, SAE latents are able to recover them. Steering the model along a selected decoder direction biases it to mention its category in images that lack it. The sparse latents also support downstream tasks, allowing decision trees to predict labels defined by Boolean rules over object categories. Together, these findings present evidence that many object concepts share identifiable feature directions spanning vision and language, yielding interpretable units for analyzing and intervening in multimodal models.",
+      "url": "https://arxiv.org/abs/2612.17128v1",
+      "pdf": "https://arxiv.org/pdf/2612.17128v1",
       "categories": [
         "cs.CV",
-        "cs.AI",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zelal Çiçek Taçyıldız Öztürk",
+        "Ruben Härle",
+        "Antonia Wüst",
+        "Kristian Kersting"
+      ],
+      "all_authors": [
+        "Zelal Çiçek Taçyıldız Öztürk",
+        "Ruben Härle",
+        "Antonia Wüst",
+        "Kristian Kersting"
+      ],
+      "affiliations": [
+        {
+          "name": "Zelal Çiçek Taçyıldız Öztürk",
+          "affiliations": []
+        },
+        {
+          "name": "Ruben Härle",
+          "affiliations": []
+        },
+        {
+          "name": "Antonia Wüst",
+          "affiliations": []
+        },
+        {
+          "name": "Kristian Kersting",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "多模态"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "Boosting Driving World Models with LiDAR Supervision",
+      "abstract": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
+      "url": "https://arxiv.org/abs/2612.17126v1",
+      "pdf": "https://arxiv.org/pdf/2612.17126v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Stéphane Eilles-Chan Way",
+        "Nicolas Sereyjol-Garros",
+        "Renaud Marlet",
+        "Nermin Samet",
+        "Victor Besnier"
+      ],
+      "all_authors": [
+        "Stéphane Eilles-Chan Way",
+        "Nicolas Sereyjol-Garros",
+        "Renaud Marlet",
+        "Nermin Samet",
+        "Victor Besnier"
+      ],
+      "affiliations": [
+        {
+          "name": "Stéphane Eilles-Chan Way",
+          "affiliations": []
+        },
+        {
+          "name": "Nicolas Sereyjol-Garros",
+          "affiliations": []
+        },
+        {
+          "name": "Renaud Marlet",
+          "affiliations": []
+        },
+        {
+          "name": "Nermin Samet",
+          "affiliations": []
+        },
+        {
+          "name": "Victor Besnier",
+          "affiliations": []
+        }
+      ],
+      "published": "2026-12-10",
+      "matched_topics": [
+        "世界模型"
+      ],
+      "priority": 1,
+      "ai_summary": {
+        "problem": "（摘要生成失败，请查看原文）",
+        "method": "",
+        "result": "",
+        "novelty": "",
+        "relevance": "",
+        "org": "",
+        "score": 5
+      },
+      "identified_orgs": []
+    },
+    {
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "url": "https://arxiv.org/abs/2612.17072v1",
+      "pdf": "https://arxiv.org/pdf/2612.17072v1",
+      "categories": [
         "cs.RO"
       ],
       "authors": [
-        "Feng Qiao",
-        "Wei Liu",
-        "Mingdian Liu",
-        "Chongruo Wu",
-        "Chenxi Lin"
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu"
       ],
       "all_authors": [
-        "Feng Qiao",
-        "Wei Liu",
-        "Mingdian Liu",
-        "Chongruo Wu",
-        "Chenxi Lin",
-        "Qirui Wu",
-        "Jinyun Zhou",
-        "Yikai Wang",
-        "Yifeng Xiong",
-        "Nathan Jacobs",
-        "Jian Huang",
-        "Xianming Liu",
-        "Hang Zhang"
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Xiao Ma",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
       ],
       "affiliations": [
         {
-          "name": "Feng Qiao",
+          "name": "Peiyan Li",
           "affiliations": []
         },
         {
-          "name": "Wei Liu",
+          "name": "Tianyi Xia",
           "affiliations": []
         },
         {
-          "name": "Mingdian Liu",
+          "name": "Yunfan Lou",
           "affiliations": []
         },
         {
-          "name": "Chongruo Wu",
+          "name": "Yutao Wang",
           "affiliations": []
         },
         {
-          "name": "Chenxi Lin",
+          "name": "Xiyu Zhu",
           "affiliations": []
         },
         {
-          "name": "Qirui Wu",
+          "name": "Tianle Jin",
           "affiliations": []
         },
         {
-          "name": "Jinyun Zhou",
+          "name": "Chengdong Xu",
           "affiliations": []
         },
         {
-          "name": "Yikai Wang",
+          "name": "Zihan Wang",
           "affiliations": []
         },
         {
-          "name": "Yifeng Xiong",
+          "name": "Zeding Li",
           "affiliations": []
         },
         {
-          "name": "Nathan Jacobs",
+          "name": "Junjian Chi",
           "affiliations": []
         },
         {
-          "name": "Jian Huang",
+          "name": "Qisen Ma",
           "affiliations": []
         },
         {
-          "name": "Xianming Liu",
+          "name": "Wenke Xia",
           "affiliations": []
         },
         {
-          "name": "Hang Zhang",
+          "name": "Zhi Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Wen Ye",
+          "affiliations": []
+        },
+        {
+          "name": "Yixiang Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Jiabing Yang",
+          "affiliations": []
+        },
+        {
+          "name": "Yuan Xu",
+          "affiliations": []
+        },
+        {
+          "name": "Yuze Zhu",
+          "affiliations": []
+        },
+        {
+          "name": "Yide Guan",
+          "affiliations": []
+        },
+        {
+          "name": "Wenxuan Song",
+          "affiliations": []
+        },
+        {
+          "name": "Qiwei Li",
+          "affiliations": []
+        },
+        {
+          "name": "Jun Guo",
+          "affiliations": []
+        },
+        {
+          "name": "Pinxin Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Yingdong Hu",
+          "affiliations": []
+        },
+        {
+          "name": "Dong An",
+          "affiliations": []
+        },
+        {
+          "name": "Keji He",
+          "affiliations": []
+        },
+        {
+          "name": "Chenyang Si",
+          "affiliations": []
+        },
+        {
+          "name": "Shiyu Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Zhibo Pang",
+          "affiliations": []
+        },
+        {
+          "name": "Sizhe An",
+          "affiliations": []
+        },
+        {
+          "name": "Xiao Ma",
+          "affiliations": []
+        },
+        {
+          "name": "Hanwu Liu",
+          "affiliations": []
+        },
+        {
+          "name": "Yan Huang",
+          "affiliations": []
+        },
+        {
+          "name": "Liang Wang",
+          "affiliations": []
+        },
+        {
+          "name": "Tao Kong",
+          "affiliations": []
+        },
+        {
+          "name": "Baoqiu Cui",
+          "affiliations": []
+        },
+        {
+          "name": "Tieniu Tan",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
-        "多模态",
-        "大模型"
+        "多模态"
       ],
       "priority": 1,
       "ai_summary": {
@@ -1411,256 +1511,69 @@
       "identified_orgs": []
     },
     {
-      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
-      "abstract": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
-      "url": "https://arxiv.org/abs/2612.15208v1",
-      "pdf": "https://arxiv.org/pdf/2612.15208v1",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "abstract": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+      "url": "https://arxiv.org/abs/2612.17071v1",
+      "pdf": "https://arxiv.org/pdf/2612.17071v1",
       "categories": [
         "cs.RO",
-        "cs.AI",
-        "cs.CV"
+        "cs.AI"
       ],
       "authors": [
-        "Jianyu Wang",
-        "Qian Ye",
-        "Xinlin Wang",
-        "Siran Xianyu",
-        "Zhen Wang"
+        "Tianyi Yang",
+        "Chenjin Wang",
+        "Zexuan Wen",
+        "Tiangang Luo",
+        "Tianle Chen"
       ],
       "all_authors": [
-        "Jianyu Wang",
-        "Qian Ye",
-        "Xinlin Wang",
-        "Siran Xianyu",
-        "Zhen Wang",
-        "Lu Chen"
+        "Tianyi Yang",
+        "Chenjin Wang",
+        "Zexuan Wen",
+        "Tiangang Luo",
+        "Tianle Chen",
+        "Zihan Zhou",
+        "Jun Gao",
+        "Wenzheng Chen"
       ],
       "affiliations": [
         {
-          "name": "Jianyu Wang",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        },
-        {
-          "name": "Qian Ye",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        },
-        {
-          "name": "Xinlin Wang",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        },
-        {
-          "name": "Siran Xianyu",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        },
-        {
-          "name": "Zhen Wang",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        },
-        {
-          "name": "Lu Chen",
-          "affiliations": [
-            "Jingshuo.ai"
-          ]
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "具身智能"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "Rank Directions Matter: Retaining, Reallocating, and Reactivating LoRA Directions for Continual Learning",
-      "abstract": "Continual learning (CL) requires models to learn from sequential tasks while preserving knowledge acquired from earlier tasks. Low-rank adaptation (LoRA) adapts foundation models parameter-efficiently, yet sequentially updating a shared adapter can overwrite earlier knowledge, whereas accumulating task-specific components increases storage and may require component routing at inference. Within a shared adapter, LoRA's rank-one decomposition lets us select a fixed number of active directions from a persistent pool. Under this global budget, preserving important directions shrinks trainable capacity as module demands shift, while deactivating unselected directions removes the gradients needed to assess their relevance to subsequent tasks. We formulate continual LoRA as temporal role allocation and propose $\\mathrm{R}^3$-LoRA, which Retains, Reallocates, and Reactivates directions. It retains historically important directions, scores active candidates using history and current-task sensitivity, and scores inactive candidates using module-conditioned evidence. Both groups then compete globally for the remaining slots across modules. $\\mathrm{R}^3$-LoRA stores no past training examples and uses a single shared adapter without task-dependent routing at inference. Experiments on CLIP-based class-incremental learning and multimodal continual instruction tuning demonstrate improved continual performance, with reduced adaptation storage and efficient merged inference in the latter setting.",
-      "url": "https://arxiv.org/abs/2612.15207v1",
-      "pdf": "https://arxiv.org/pdf/2612.15207v1",
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "authors": [
-        "Hao Yu",
-        "Quan Cheng",
-        "Lijun Zhang"
-      ],
-      "all_authors": [
-        "Hao Yu",
-        "Quan Cheng",
-        "Lijun Zhang"
-      ],
-      "affiliations": [
-        {
-          "name": "Hao Yu",
+          "name": "Tianyi Yang",
           "affiliations": []
         },
         {
-          "name": "Quan Cheng",
+          "name": "Chenjin Wang",
           "affiliations": []
         },
         {
-          "name": "Lijun Zhang",
+          "name": "Zexuan Wen",
+          "affiliations": []
+        },
+        {
+          "name": "Tiangang Luo",
+          "affiliations": []
+        },
+        {
+          "name": "Tianle Chen",
+          "affiliations": []
+        },
+        {
+          "name": "Zihan Zhou",
+          "affiliations": []
+        },
+        {
+          "name": "Jun Gao",
+          "affiliations": []
+        },
+        {
+          "name": "Wenzheng Chen",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
-      "abstract": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute. DejaWorld thus extends world-model scaling beyond training, turning accumulated experience into more accurate predictions and better robot decisions.",
-      "url": "https://arxiv.org/abs/2612.15199v1",
-      "pdf": "https://arxiv.org/pdf/2612.15199v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Zheng Cao",
-        "Yuncong Yang",
-        "Jiaben Chen",
-        "Kushaan Naskar",
-        "Haoyu Zhen"
-      ],
-      "all_authors": [
-        "Zheng Cao",
-        "Yuncong Yang",
-        "Jiaben Chen",
-        "Kushaan Naskar",
-        "Haoyu Zhen",
-        "Chuang Gan"
-      ],
-      "affiliations": [
-        {
-          "name": "Zheng Cao",
-          "affiliations": []
-        },
-        {
-          "name": "Yuncong Yang",
-          "affiliations": []
-        },
-        {
-          "name": "Jiaben Chen",
-          "affiliations": []
-        },
-        {
-          "name": "Kushaan Naskar",
-          "affiliations": []
-        },
-        {
-          "name": "Haoyu Zhen",
-          "affiliations": []
-        },
-        {
-          "name": "Chuang Gan",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
         "世界模型",
         "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": []
-    },
-    {
-      "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
-      "abstract": "Vision-language model (VLM) agents have recently been applied to 3D reconstruction. Instead of a point cloud or a radiance field, they produce structured scenes of separate, editable objects, enabling applications in content creation, digital twins, simulation, and robotics. Existing evaluations use synthetic environments or isolated objects and assess only one or two aspects, typically the rendered appearance or the geometry error, whereas a usable reconstruction must also be correct in other aspects, such as objects and their arrangement. We introduce AgentReconArena, a comprehensive benchmark for agentic structured 3D reconstruction on real ScanNet++ captures. It scores five complementary aspects, covering geometry, object matching, layout, visual fidelity and physical stability, and complements the perceptual aspects with human and VLM studies. Using AgentReconArena, we study the two factors that shape reconstruction quality: the base VLM and the harness. We compare base models within the same default harness and decompose existing agentic 3D systems into reusable harness components that we evaluate individually and in combination. AgentReconArena clearly separates the base models and shows the strengths and weaknesses of each one across the five aspects. It also attributes harness gains to individual components, identifies the components that effectively improve the aspects they target, and finds that their combination improves every aspect over the default harness. By making five complementary aspects of structured reconstruction measurable and attributing progress to the base model or to individual harness components, AgentReconArena provides a foundation for understanding and advancing agentic 3D reconstruction.",
-      "url": "https://arxiv.org/abs/2612.15179v1",
-      "pdf": "https://arxiv.org/pdf/2612.15179v1",
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "authors": [
-        "Haoxuan Li",
-        "Ziya Erkoç",
-        "Sebastian Schwarz",
-        "Lei Li",
-        "Angela Dai"
-      ],
-      "all_authors": [
-        "Haoxuan Li",
-        "Ziya Erkoç",
-        "Sebastian Schwarz",
-        "Lei Li",
-        "Angela Dai",
-        "Matthias Nießner"
-      ],
-      "affiliations": [
-        {
-          "name": "Haoxuan Li",
-          "affiliations": []
-        },
-        {
-          "name": "Ziya Erkoç",
-          "affiliations": []
-        },
-        {
-          "name": "Sebastian Schwarz",
-          "affiliations": []
-        },
-        {
-          "name": "Lei Li",
-          "affiliations": []
-        },
-        {
-          "name": "Angela Dai",
-          "affiliations": []
-        },
-        {
-          "name": "Matthias Nießner",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
         "Agent"
       ],
       "priority": 1,
@@ -1674,68 +1587,75 @@
         "score": 5
       },
       "identified_orgs": []
-    }
-  ],
-  "key_lab_papers": [
+    },
     {
-      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-      "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
-      "url": "https://arxiv.org/abs/2612.15482v1",
-      "pdf": "https://arxiv.org/pdf/2612.15482v1",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "abstract": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+      "url": "https://arxiv.org/abs/2612.17024v1",
+      "pdf": "https://arxiv.org/pdf/2612.17024v1",
       "categories": [
-        "cs.CV"
+        "cs.RO",
+        "cs.AI"
       ],
       "authors": [
-        "Thao Nguyen",
-        "Viet Nguyen",
-        "Krishna Kumar Singh",
-        "Eli Shechtman",
-        "Alexei A. Efros"
+        "Diyuan Hou",
+        "Yifan Tang",
+        "Zhicheng Li",
+        "MingMing Yu",
+        "Yuxin Lin"
       ],
       "all_authors": [
-        "Thao Nguyen",
-        "Viet Nguyen",
-        "Krishna Kumar Singh",
-        "Eli Shechtman",
-        "Alexei A. Efros",
-        "Yong Jae Lee",
-        "Yuheng Li"
+        "Diyuan Hou",
+        "Yifan Tang",
+        "Zhicheng Li",
+        "MingMing Yu",
+        "Yuxin Lin",
+        "Jiabin Lou",
+        "Jie Luo",
+        "Zhaoxin Fan",
+        "Wenjun Wu"
       ],
       "affiliations": [
         {
-          "name": "Thao Nguyen",
+          "name": "Diyuan Hou",
           "affiliations": []
         },
         {
-          "name": "Viet Nguyen",
+          "name": "Yifan Tang",
           "affiliations": []
         },
         {
-          "name": "Krishna Kumar Singh",
+          "name": "Zhicheng Li",
           "affiliations": []
         },
         {
-          "name": "Eli Shechtman",
+          "name": "MingMing Yu",
           "affiliations": []
         },
         {
-          "name": "Alexei A. Efros",
+          "name": "Yuxin Lin",
           "affiliations": []
         },
         {
-          "name": "Yong Jae Lee",
+          "name": "Jiabin Lou",
           "affiliations": []
         },
         {
-          "name": "Yuheng Li",
+          "name": "Jie Luo",
+          "affiliations": []
+        },
+        {
+          "name": "Zhaoxin Fan",
+          "affiliations": []
+        },
+        {
+          "name": "Wenjun Wu",
           "affiliations": []
         }
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "matched_topics": [
-        "多模态",
-        "大模型",
-        "Agent"
+        "多模态"
       ],
       "priority": 1,
       "ai_summary": {
@@ -1747,119 +1667,11 @@
         "org": "",
         "score": 5
       },
-      "identified_orgs": [
-        "Google",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
-      "url": "https://arxiv.org/abs/2612.15424v1",
-      "pdf": "https://arxiv.org/pdf/2612.15424v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Yuanhao Ban",
-        "Hengguang Zhou",
-        "Jiaqi Feng",
-        "Xiaohuan Pei",
-        "Justin Cui"
-      ],
-      "all_authors": [
-        "Yuanhao Ban",
-        "Hengguang Zhou",
-        "Jiaqi Feng",
-        "Xiaohuan Pei",
-        "Justin Cui",
-        "Cho-Jui Hsieh"
-      ],
-      "affiliations": [
-        {
-          "name": "Yuanhao Ban",
-          "affiliations": []
-        },
-        {
-          "name": "Hengguang Zhou",
-          "affiliations": []
-        },
-        {
-          "name": "Jiaqi Feng",
-          "affiliations": []
-        },
-        {
-          "name": "Xiaohuan Pei",
-          "affiliations": []
-        },
-        {
-          "name": "Justin Cui",
-          "affiliations": []
-        },
-        {
-          "name": "Cho-Jui Hsieh",
-          "affiliations": []
-        }
-      ],
-      "published": "2026-12-09",
-      "matched_topics": [
-        "多模态",
-        "大模型"
-      ],
-      "priority": 1,
-      "ai_summary": {
-        "problem": "（摘要生成失败，请查看原文）",
-        "method": "",
-        "result": "",
-        "novelty": "",
-        "relevance": "",
-        "org": "",
-        "score": 5
-      },
-      "identified_orgs": [
-        "Google"
-      ]
+      "identified_orgs": []
     }
   ],
-  "org_analysis": [
-    {
-      "org": "Google",
-      "count": 2,
-      "topics": {
-        "多模态": 2,
-        "大模型": 2,
-        "Agent": 1
-      },
-      "papers": [
-        {
-          "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-          "url": "https://arxiv.org/abs/2612.15482v1",
-          "score": 5
-        },
-        {
-          "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-          "url": "https://arxiv.org/abs/2612.15424v1",
-          "score": 5
-        }
-      ]
-    },
-    {
-      "org": "Anthropic",
-      "count": 1,
-      "topics": {
-        "多模态": 1,
-        "大模型": 1,
-        "Agent": 1
-      },
-      "papers": [
-        {
-          "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-          "url": "https://arxiv.org/abs/2612.15482v1",
-          "score": 5
-        }
-      ]
-    }
-  ],
+  "key_lab_papers": [],
+  "org_analysis": [],
   "contacts": [],
   "daily_insight": {
     "hot_topics": "（今日趋势分析未能生成）",
